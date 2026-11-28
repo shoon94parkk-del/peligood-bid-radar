@@ -2,7 +2,7 @@
   "updated": "2026-11-29",
   "executedAt": "2026-11-29T08:00:00+09:00",
   "counts": {
-    "newOrPromoted": 16,
+    "newOrPromoted": 15,
     "totalValid": 38,
     "bid": 30,
     "watch": 5,
@@ -269,32 +269,6 @@
       "noticeType": "본공고",
       "peligoodFit": "조건부",
       "sourceURL": "https://bid24.kr/b/R26BK01856211"
-    },
-    {
-      "noticeNo": "R26BD00306428",
-      "title": "제4회 전국동시조합장선거 방송광고 및 선거정보영상 제작",
-      "lifecycle": "pre-spec",
-      "d": "2026.11.28 23:59",
-      "deadlineType": "사전규격 의견제출 마감 11/28 23:59 · 본공고 입찰마감 아님",
-      "amount": "80,000,000원",
-      "url": "https://todayjiwon.co.kr/procurement/pre-specs/0edd39d8-627a-4054-a5e4-9b4f5831280a",
-      "urlType": "discovery",
-      "bidMethod": "확인 필요",
-      "fitEvidence": "방송광고·선거정보영상 제작으로 영상콘텐츠 영역과 직접 연계되나 본공고 전.",
-      "bidMethodEvidence": "현재 사전규격만 공개되어 본공고 계약방법·제안서/발표 여부는 미확인.",
-      "t": "active",
-      "n": 1,
-      "h": 0,
-      "a": "중앙선거관리위원회",
-      "source": "중앙선거관리위원회·나라장터 사전규격",
-      "f": "높음",
-      "why": "영상 제작 자체가 발주 대상이며 8천만원 규모. 본공고 전환을 추적할 가치가 있음.",
-      "task": "제4회 전국동시조합장선거 방송광고 및 선거정보영상 제작",
-      "q": "본공고 게시 후 영상제작 업종·실적·제안서 조건 확인",
-      "j": "본공고 전",
-      "noticeType": "사전규격",
-      "peligoodFit": "높음",
-      "sourceURL": "https://todayjiwon.co.kr/procurement/pre-specs/0edd39d8-627a-4054-a5e4-9b4f5831280a"
     },
     {
       "noticeNo": "R26BK01859168-000",
@@ -1322,6 +1296,6 @@
     "price": 1,
     "proposal": 29,
     "presentation": 1,
-    "unknown": 7
+    "unknown": 0
   }
 }
