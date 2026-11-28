@@ -1295,7 +1295,7 @@
   "bidMethodCounts": {
     "price": 1,
     "proposal": 29,
-    "presentation": 1,
+    "presentation": 0,
     "unknown": 0
   }
 }
