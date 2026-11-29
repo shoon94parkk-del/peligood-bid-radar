@@ -1,0 +1,1367 @@
+{
+  "updated": "2026-11-30",
+  "executedAt": "2026-11-30T08:00:00+09:00",
+  "counts": {
+    "newOrPromoted": 5,
+    "totalValid": 43,
+    "bid": 32,
+    "watch": 8,
+    "preSpec": 0,
+    "plan": 0
+  },
+  "new": [
+    {
+      "noticeNo": "R26BK01841737-000",
+      "title": "2027년 농식품부 온라인 홍보 콘텐츠 제작 확산",
+      "lifecycle": "bid",
+      "d": "2026.11.30 11:00",
+      "deadlineType": "전자입찰 마감 11/30 11:00 · 자격등록 11/29 18:00 · 공동이행",
+      "amount": "929,000,000원(VAT 포함), 추정가격 844,545,455원",
+      "url": "https://work.00data.kr/projects/R26BK01841737",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "정책 영상·숏폼·인플루언서 협업·라이브 촬영·SNS 콘텐츠 제작/운영을 포함하는 대형 영상콘텐츠 사업으로 직접 연계.",
+      "bidMethodEvidence": "제한경쟁·협상에 의한 계약, 기술90/가격10. 가격입찰서와 정성·정량 제안서 제출 필수. 공동이행 가능. 별도 발표 의무는 원문상 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "농림수산식품교육문화정보원",
+      "source": "농림수산식품교육문화정보원·나라장터",
+      "f": "높음",
+      "why": "영상·숏폼·라이브·SNS 운영이 대규모로 포함되어 페리굿의 영상/디지털콘텐츠 역량과 직접 연계.",
+      "task": "2027년 농식품부 온라인 홍보 콘텐츠 기획·제작·확산 및 SNS/라이브 운영",
+      "q": "기타자유업종+광고대행업 또는 방송영상독립제작자 또는 비디오물제작업, 동영상제작서비스 직접생산확인",
+      "j": "공동이행 가능",
+      "noticeType": "본공고",
+      "peligoodFit": "높음",
+      "sourceURL": "https://work.00data.kr/projects/R26BK01841737"
+    },
+    {
+      "noticeNo": "R26BK01835749-000",
+      "title": "2026년 첨단제작 집중지원 영화 ‘괴기병동’ 후반작업 CG 용역",
+      "lifecycle": "bid",
+      "d": "2026.11.30 11:00",
+      "deadlineType": "전자입찰 마감 11/30 11:00 · 자격등록 11/29 18:00",
+      "amount": "220,000,000원(VAT 포함), 추정가격 200,000,000원",
+      "url": "https://work.00data.kr/projects/R26BK01835749",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "영화 후반작업 CG 용역으로 3D/CG/VFX 역량과 직접 인접.",
+      "bidMethodEvidence": "재공고·일반경쟁·협상에 의한 계약, 기술80/가격20. 전자입찰·제안요청서 존재. 공동수급 불허. 발표 의무는 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "(주)메이킹에이프린트",
+      "source": "(주)메이킹에이프린트·나라장터",
+      "f": "높음",
+      "why": "CG 후반작업 자체가 핵심이고 제한 없음으로 표시되어 협력/수주 검토 가치가 높음.",
+      "task": "영화 ‘괴기병동’ 후반작업 CG",
+      "q": "업종·지역 제한 없음으로 확인되나 첨부 RFP 세부 조건 재확인",
+      "j": "공동수급 불허",
+      "noticeType": "재공고",
+      "peligoodFit": "높음",
+      "sourceURL": "https://work.00data.kr/projects/R26BK01835749"
+    },
+    {
+      "noticeNo": "R26BK01862315-000",
+      "title": "2026 반도체소부장 혁신융합대학사업 동영상 콘텐츠 개발 용역",
+      "lifecycle": "bid",
+      "d": "2026.12.08 11:00",
+      "deadlineType": "전자입찰 마감 12/8 11:00 · 자격등록 12/7 18:00 · 재공고",
+      "amount": "75,000,000원(VAT 포함), 추정가격 68,181,818원",
+      "url": "https://bid24.kr/b/R26BK01862315",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "반도체 전공·실무 온라인 동영상 콘텐츠 제작으로 교육콘텐츠·촬영·편집·코딩 역량과 직접 연계.",
+      "bidMethodEvidence": "제한경쟁·협상에 의한 계약, 기술90/가격10. 재공고이며 제안요청서 제출. 발표 의무는 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "서울과학기술대학교 산학협력단",
+      "source": "서울과학기술대학교 산학협력단·나라장터",
+      "f": "높음",
+      "why": "반도체 교육콘텐츠 3개 전공+4개 실무과목 제작 사업으로 분야 적합성이 높고 재공고라 참여 기회가 다시 열림.",
+      "task": "반도체소부장 혁신융합대학 온라인 동영상 콘텐츠 개발",
+      "q": "소프트웨어사업자(디지털콘텐츠개발서비스사업), 이러닝서비스업 및 서울 소재지 요건 원문 확인",
+      "j": "공동수급 불허",
+      "noticeType": "재공고",
+      "peligoodFit": "높음",
+      "sourceURL": "https://bid24.kr/b/R26BK01862315"
+    },
+    {
+      "noticeNo": "R26BK01856606-000",
+      "title": "2026년 첨단제작 집중지원 영화 복수귀 후반작업 DI 용역",
+      "lifecycle": "bid",
+      "d": "2026.12.08 10:00",
+      "deadlineType": "전자입찰 마감 12/8 10:00 · 자격등록 12/7 18:00",
+      "amount": "55,000,000원(VAT 포함), 추정가격 50,000,000원",
+      "url": "https://work.00data.kr/projects/R26BK01856606",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "영화 후반작업 DI 용역으로 영상 후반·색보정/후반제작 역량과 인접.",
+      "bidMethodEvidence": "일반경쟁·협상에 의한 계약, 기술80/가격20. 업종·지역 제한 없음, 공동수급 불허. 발표 의무는 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 0,
+      "a": "(주)루이스픽쳐스",
+      "source": "(주)루이스픽쳐스·나라장터",
+      "f": "조건부",
+      "why": "후반제작은 적합하지만 페리굿의 핵심 XR/3D보다는 영상 후반작업 비중이 높아 조건부.",
+      "task": "영화 ‘복수귀’ 후반작업 DI",
+      "q": "제안요청서상 전문인력·장비 등 세부조건 원문 확인",
+      "j": "공동수급 불허",
+      "noticeType": "본공고",
+      "peligoodFit": "조건부",
+      "sourceURL": "https://work.00data.kr/projects/R26BK01856606"
+    },
+    {
+      "noticeNo": "R26BK01854479-001",
+      "title": "대구대학교 신규 홍보 영상 제작",
+      "lifecycle": "bid",
+      "d": "2026.12.07 11:30",
+      "deadlineType": "직접입찰 마감 12/7 10:30 · 개찰 11:30 · 001차 변경공고",
+      "amount": "25,000,000원(VAT 포함), 추정가격 22,727,273원",
+      "url": "https://www.bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=3216247",
+      "urlType": "discovery",
+      "bidMethod": "가격입찰",
+      "fitEvidence": "홍보영상 1식(인트로·브로슈어·영문자막) 제작으로 영상 제작 역량과 직접 연계.",
+      "bidMethodEvidence": "001차 변경공고가 최신. 일반경쟁·직접입찰·최저가낙찰제이며 업종·지역 제한 없음, 공동수급 불허. 기술제안서 평가형으로 확인되지 않아 가격입찰로 기록.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "대구대학교",
+      "source": "대구대학교·나라장터",
+      "f": "높음",
+      "why": "직접 수행 가능한 소규모 홍보영상 사업이며 전국 제한 없음. 최신 차수는 -001로 승격.",
+      "task": "대구대학교 신규 홍보 영상 1식",
+      "q": "업종·지역 제한 없음",
+      "j": "공동수급 불허",
+      "noticeType": "변경공고",
+      "peligoodFit": "높음",
+      "sourceURL": "https://www.bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=3216247"
+    },
+    {
+      "noticeNo": "R26BK01858530-000",
+      "title": "2027년 과학기술·정보통신 문화 확산 홍보 영상 제작",
+      "lifecycle": "bid",
+      "d": "2027.01.06 10:00",
+      "deadlineType": "전자입찰 마감 2027/1/6 10:00 · 자격등록 2027/1/5 18:00 · 공동이행",
+      "amount": "403,350,000원(VAT 포함), 추정가격 363,636,364원",
+      "url": "https://narais.com/b/servc/R26BK01858530/000",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "과학기술·정보통신 문화 확산 홍보 영상 제작으로 과학/기술 기반 디지털영상 역량과 직접 연계.",
+      "bidMethodEvidence": "제한경쟁·협상에 의한 계약, 전자입찰. 공동이행 가능. 기술·가격 세부 배점은 원문 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "과학기술정보통신부",
+      "source": "과학기술정보통신부·나라장터",
+      "f": "높음",
+      "why": "3.6억원대 전국 영상 제작 사업으로 규모와 분야 적합성이 모두 높음.",
+      "task": "2027년 과학기술·정보통신 문화 확산 홍보 영상 제작",
+      "q": "동영상제작서비스 및 직접생산 등 원문 자격 확인",
+      "j": "공동이행 가능",
+      "noticeType": "본공고",
+      "peligoodFit": "높음",
+      "sourceURL": "https://narais.com/b/servc/R26BK01858530/000"
+    },
+    {
+      "noticeNo": "R26BK01856819-002",
+      "title": "2026년 한국영화 첨단제작 집중지원 영화 [심판] AI 제작 용역 입찰공고",
+      "lifecycle": "bid",
+      "d": "2026.12.09 12:00",
+      "deadlineType": "최신 002차 전자입찰 마감 12/9 12:00 · 자격등록 12/8 18:00",
+      "amount": "110,000,000원(VAT 포함), 추정가격 100,000,000원",
+      "url": "https://jodaln.com/bid/R26BK01856819/002",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "AI 기반 영화 제작 용역으로 생성형 AI·영상/VFX 콘텐츠 제작 역량과 직접 인접.",
+      "bidMethodEvidence": "최신 002차 변경공고. 일반경쟁·협상에 의한 계약, 기술80/가격20, 업종·지역 제한 없음, 공동수급 불허. 최신 차수 확인 후 활성화.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "(주)수필름",
+      "source": "(주)수필름·나라장터",
+      "f": "높음",
+      "why": "AI 영상 제작 자체가 핵심이며 최신 002차가 확인되어 stale 000/001을 되살리지 않고 최신 차수만 유지.",
+      "task": "영화 ‘심판’ AI 제작",
+      "q": "업종·지역 제한 없음으로 표시되나 제안요청서 세부 실적/인력요건 원문 확인",
+      "j": "공동수급 불허",
+      "noticeType": "변경공고",
+      "peligoodFit": "높음",
+      "sourceURL": "https://jodaln.com/bid/R26BK01856819/002"
+    },
+    {
+      "noticeNo": "R26BK01853513-000",
+      "title": "2026년 중예산 한국영화 제작지원작 투피스 CG/VFX 제작 용역",
+      "lifecycle": "bid",
+      "d": "2026.12.07 11:00",
+      "deadlineType": "전자입찰 마감 12/7 11:00 · 자격등록 12/6 18:00",
+      "amount": "110,000,000원(VAT 포함), 추정가격 약 100,000,000원",
+      "url": "https://ipchal.kr/notice/G-R26BK01853513",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "영화 CG/VFX 제작으로 3D·CG·영상 후반제작 역량과 직접 연계.",
+      "bidMethodEvidence": "일반경쟁·협상에 의한 계약. 공동수급 불허, 업종 제한 없음으로 공개 요약. 기술/가격 세부배점은 원문 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "주식회사 컨텐츠맵",
+      "source": "주식회사 컨텐츠맵·나라장터",
+      "f": "높음",
+      "why": "CG/VFX가 직접 과업이며 전국 제한 없음으로 표시되어 협력/수주 검토 가치가 높음.",
+      "task": "중예산 한국영화 ‘투피스’ CG/VFX 제작",
+      "q": "원문 제안요청서의 실적·인력·장비 조건 확인 필요",
+      "j": "공동수급 불허",
+      "noticeType": "본공고",
+      "peligoodFit": "높음",
+      "sourceURL": "https://ipchal.kr/notice/G-R26BK01853513"
+    },
+    {
+      "noticeNo": "R26BK01856156-000",
+      "title": "2027년 명의 3D CG 애니메이션 외주 제작 용역",
+      "lifecycle": "bid",
+      "d": "2026.12.07 10:00",
+      "deadlineType": "전자입찰 마감 12/7 10:00 · 자격등록 12/6 18:00",
+      "amount": "129,195,000원(VAT 포함), 추정가격 117,450,000원",
+      "url": "https://bid24.kr/b/R26BK01856156",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "3D CG 애니메이션 외주 제작으로 3D 모델링·애니메이션 역량과 매우 직접적.",
+      "bidMethodEvidence": "일반경쟁·협상에 의한 계약, 기술80/가격20. 전국·공동수급 불허, 비디오물제작업/방송영상독립제작자/영화제작업/음반·음악영상물제작업 등 자격.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "한국교육방송공사",
+      "source": "한국교육방송공사·나라장터",
+      "f": "매우 높음",
+      "why": "3D CG 애니메이션 자체가 핵심 과업이고 전국 참여 가능.",
+      "task": "2027년 명의 3D CG 애니메이션 외주 제작",
+      "q": "비디오물제작업·방송영상독립제작자·영화제작업·음반/음악영상물제작업 등",
+      "j": "공동수급 불허",
+      "noticeType": "본공고",
+      "peligoodFit": "매우 높음",
+      "sourceURL": "https://bid24.kr/b/R26BK01856156"
+    },
+    {
+      "noticeNo": "R26BK01856211-000",
+      "title": "2026 문화선도산단 FOOH 콘텐츠 개발 용역",
+      "lifecycle": "bid",
+      "d": "2026.12.10 10:00",
+      "deadlineType": "전자입찰 마감 12/10 10:00 · 자격등록 12/9 18:00",
+      "amount": "90,000,000원(VAT 포함), 추정가격 81,818,182원",
+      "url": "https://bid24.kr/b/R26BK01856211",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "실감형 FOOH 콘텐츠 개발로 디지털/실감 콘텐츠 제작과 직접 연계.",
+      "bidMethodEvidence": "제한경쟁·협상에 의한 계약, 기술80/가격20. 인천 지역제한 및 산업디자인전문회사(시각/종합/멀티미디어) 요건.",
+      "t": "active",
+      "n": 1,
+      "h": 0,
+      "a": "인천테크노파크",
+      "source": "인천테크노파크·나라장터",
+      "f": "조건부",
+      "why": "실감형 FOOH는 적합하지만 인천 지역제한·디자인 업종 요건으로 단독 참가 가능성 조건부.",
+      "task": "문화선도산단 FOOH 실감형 콘텐츠 개발",
+      "q": "산업디자인전문회사(시각/종합/멀티미디어), 인천 지역제한",
+      "j": "공동수급 불허",
+      "noticeType": "본공고",
+      "peligoodFit": "조건부",
+      "sourceURL": "https://bid24.kr/b/R26BK01856211"
+    },
+    {
+      "noticeNo": "R26BK01859168-000",
+      "title": "의학연구원 IPE 죽음교육 VR 콘텐츠 개발 용역",
+      "lifecycle": "bid",
+      "d": "2026.12.10 10:00",
+      "deadlineType": "전자입찰 마감 12/10 10:00 · 자격등록 12/9 18:00",
+      "amount": "85,000,000원(VAT 포함), 추정가격 77,272,727원",
+      "url": "https://narais.com/b/servc/R26BK01859168/000",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "의학연구원 IPE 죽음교육을 위한 VR 콘텐츠 개발 자체가 핵심 과업으로 페리굿의 VR·교육콘텐츠 역량과 직접 일치.",
+      "bidMethodEvidence": "제한경쟁·협상에 의한 계약(SW사업), 기술90/가격10. 공동수급 불허. 제안서 평가 후 협상 방식.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "부산대학교 산학협력단",
+      "source": "부산대학교 산학협력단·나라장터",
+      "f": "매우 높음",
+      "why": "대학 산학협력단 발주 VR 교육콘텐츠 개발이며 전국 참여 가능으로 확인되어 신규 핵심 후보.",
+      "task": "IPE 죽음교육 VR 콘텐츠 개발",
+      "q": "소프트웨어사업자(디지털콘텐츠개발서비스사업), 지역 제한 없음",
+      "j": "공동수급 불허",
+      "noticeType": "본공고",
+      "peligoodFit": "매우 높음",
+      "sourceURL": "https://narais.com/b/servc/R26BK01859168/000"
+    },
+    {
+      "noticeNo": "R26BK01854489-000",
+      "title": "2026년 부산수학문화관 AI디지털 전시 콘텐츠 개발 제작 및 설치 제안요청서",
+      "lifecycle": "bid",
+      "d": "2026.12.08 16:00",
+      "deadlineType": "전자입찰 마감 12/8 16:00 · 자격등록 12/8 16:00 · 공동이행 또는 분담이행",
+      "amount": "221,000,000원(VAT 포함), 추정가격 200,909,091원",
+      "url": "https://nara.salusai.kr/notice/980326",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "AI·디지털 전시 콘텐츠 개발·제작·설치로 실감형 전시·교육콘텐츠 제작 역량과 직접 연계.",
+      "bidMethodEvidence": "제한경쟁·협상에 의한 계약, 기술·가격 평가형. 공동이행 또는 분담이행 가능. 발표 의무는 원문 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "부산광역시교육청 부산광역시교육청창의융합교육원",
+      "source": "부산광역시교육청·나라장터",
+      "f": "매우 높음",
+      "why": "2.2억원 규모의 AI·디지털 전시 콘텐츠 개발·제작·설치로 페리굿의 전시·체험·디지털콘텐츠 역량과 직접 연결.",
+      "task": "부산수학문화관 AI·디지털 전시 콘텐츠 개발·제작 및 설치",
+      "q": "업종·지역·세부 기술요건은 원문 확인 필요; 공동이행 또는 분담이행 가능",
+      "j": "공동이행 또는 분담이행",
+      "noticeType": "본공고",
+      "peligoodFit": "매우 높음",
+      "sourceURL": "https://nara.salusai.kr/notice/980326"
+    },
+    {
+      "noticeNo": "R26BK01838155-000",
+      "title": "2027년 디지털정부 전시체험관 운영 및 관리",
+      "lifecycle": "bid",
+      "d": "2026.12.01 10:00",
+      "deadlineType": "전자입찰 마감 12/1 10:00 · 자격등록·공동수급협정 11/30 18:00",
+      "amount": "99,876,834원(VAT 포함), 추정가격 90,797,122원",
+      "url": "https://narais.com/b/servc/R26BK01838155/000",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "디지털정부 전시체험관 운영·콘텐츠 업데이트·홍보물 제작이 핵심으로 전시체험·디지털콘텐츠 역량과 직접 연계.",
+      "bidMethodEvidence": "제한경쟁·협상에 의한 계약, 기술90/가격10. 제안서 평가형. 산업디자인전문회사(환경디자인/종합디자인) 요건과 전시회기획및대행서비스 직접생산확인 요건 확인. 공동이행 가능. 발표 의무는 원문에서 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "한국지능정보사회진흥원",
+      "source": "한국지능정보사회진흥원·나라장터",
+      "f": "조건부",
+      "why": "전시체험관 운영과 콘텐츠 업데이트는 적합하나 산업디자인 전문회사/직접생산 요건 때문에 단독 참가 자격은 조건부.",
+      "task": "2027년 디지털정부 전시체험관 운영·시설관리·콘텐츠 업데이트",
+      "q": "산업디자인전문회사(환경디자인/종합디자인), 중소기업·소상공인, 전시회기획및대행서비스 직접생산확인증명서",
+      "j": "공동이행 가능",
+      "noticeType": "본공고",
+      "peligoodFit": "조건부",
+      "sourceURL": "https://narais.com/b/servc/R26BK01838155/000"
+    },
+    {
+      "noticeNo": "R26BK01862944-001",
+      "title": "스마트 자율제조 시스템 통합 플랫폼 구축 용역[긴급]",
+      "lifecycle": "bid",
+      "d": "2026.12.08 14:00",
+      "deadlineType": "가격입찰 마감 12/8 14:00 · 제안서·자격등록 12/8 11:00 · 방문 제출 · 발표 없음",
+      "amount": "626,500,000원(VAT 포함), 추정가격 569,545,455원",
+      "url": "https://jodaln.com/bid/R26BK01862944/001",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "5개 제조공정의 디지털트윈 실습라인·데이터 수집·OPC UA·3D 디지털트윈 통합이 핵심으로 페리굿의 가상공장/디지털트윈 역량과 직접 연계되지만 SI·장비통합 비중이 큼.",
+      "bidMethodEvidence": "001차 변경공고. 제한경쟁·협상에 의한 계약, 기술80/가격20. 제안서·서류는 12/8 11:00 경일대 구매팀 방문 제출, 가격입찰은 나라장터 14:00. 기술평가는 서류평가이며 발표 없음. 공동수급 불허.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "경일대학교 산학협력단",
+      "source": "경일대학교 산학협력단·나라장터",
+      "f": "조건부",
+      "why": "디지털트윈/가상공장 핵심 과업이지만 소프트웨어사업자 등록, 중소기업 요건, 제조장비·센서·PLC·로봇 통합 및 6명 이상 인력평가 때문에 단독 수주보다는 SI 파트너 협력이 현실적.",
+      "task": "스마트 자율제조 데이터 수집시스템·디지털트윈 실습라인 10종 구축 및 통합",
+      "q": "소프트웨어사업자(컴퓨터관련서비스업), 중소기업·소상공인 확인서, 상세 실적/인력요건 원문 확인",
+      "j": "공동수급 불허",
+      "noticeType": "변경공고",
+      "peligoodFit": "조건부",
+      "sourceURL": "https://jodaln.com/bid/R26BK01862944/001"
+    }
+  ],
+  "updates": [],
+  "removedOrExcluded": [
+    {
+      "noticeNo": "R26BK01822551-000",
+      "status": "missed-registration",
+      "reason": "국립청주박물관 디지털문화관 공간 설계 및 제작·설치. 11/25 10:00 마감이나 자격등록·공동수급협정이 11/24 18:00에 선마감되어 이번 실행시점에는 신규 참여 불가. 향후 유사사업 watch 후보."
+    },
+    {
+      "noticeNo": "R26BK01849029-000",
+      "status": "conditional-excluded",
+      "reason": "게임 체험 팝업 전시 운영. 부산광역시 지역제한 및 행사대행업 요건으로 페리굿 단독 참가 가능성 낮아 활성 카드에서 제외."
+    },
+    {
+      "noticeNo": "R26BK01846254-000",
+      "status": "conditional-excluded",
+      "reason": "문화도시 공주 겨울 반짝 매장 운영. 공주시 소재 지역제한과 행사대행업·직접생산 요건으로 페리굿 단독 참가 가능성 낮아 활성 카드에서 제외."
+    },
+    {
+      "noticeNo": "R26BK01838974-000",
+      "status": "conditional-excluded",
+      "reason": "AI-CAE 사출성형 시뮬레이터·인터페이스 개발. 산업용 CAE 알고리즘·플랫폼 개발이 핵심이고 페리굿 안전/교육 시뮬레이터와 직접성이 낮아 제외."
+    },
+    {
+      "noticeNo": "R26BK01849457-000",
+      "status": "conditional-excluded",
+      "reason": "KAIST VR기반 보행자 시뮬레이터 구매. 11/27 마감이지만 물품 구매 중심(멀티미디어학습장치)으로 콘텐츠/개발 용역이 아니어서 제외."
+    },
+    {
+      "noticeNo": "R26BK01852106-000",
+      "status": "closed-missed",
+      "reason": "한국광해광업공단 안전체험버스 VR 시뮬레이터 제작 용역. 11/24 16:00 마감·자격등록 13:59 선마감으로 금일 참여 불가. 최근 누락 복구/감사 기록으로 보존."
+    },
+    {
+      "noticeNo": "R26BK01825909-000",
+      "status": "expired-before-snapshot",
+      "reason": "2027년 부산영상위원회 온라인홍보 운영 대행. 11/25 10:00 마감으로 11/26 스냅샷 시점 이미 종료."
+    },
+    {
+      "noticeNo": "R26BK01818190-000",
+      "status": "expired-before-snapshot",
+      "reason": "2027년 원자력안전위원회 정책소통 영상 콘텐츠 제작. 11/25 10:00 마감으로 11/26 스냅샷 시점 이미 종료."
+    },
+    {
+      "noticeNo": "R26BK01849457-000",
+      "status": "conditional-excluded",
+      "reason": "KAIST VR기반 보행자 시뮬레이터 구매는 11/27 10:00 마감이나 물품 구매 중심의 소액수의견적이라 콘텐츠 개발/제작 용역이 아니어서 활성 카드에서 제외."
+    },
+    {
+      "noticeNo": "R26BK01832132-000",
+      "status": "expired-before-snapshot",
+      "reason": "11/27 14:00 마감으로 11/28 스냅샷에서 활성 목록 제외."
+    },
+    {
+      "noticeNo": "R26BK01832158-000",
+      "status": "expired-before-snapshot",
+      "reason": "11/27 10:00 제안서·서류 마감으로 11/28 활성 목록 제외."
+    },
+    {
+      "noticeNo": "R26BK01834100-000",
+      "status": "expired-before-snapshot",
+      "reason": "11/27 10:00 마감 및 11/26 18:00 자격 선마감으로 활성 목록 제외."
+    },
+    {
+      "noticeNo": "R26BK01813987-000",
+      "status": "expired-before-snapshot",
+      "reason": "11/27 10:00 마감으로 활성 목록 제외."
+    },
+    {
+      "noticeNo": "R26BK01825212-000",
+      "status": "expired-before-snapshot",
+      "reason": "11/27 10:00 마감으로 활성 목록 제외."
+    },
+    {
+      "noticeNo": "R26BK01862666-000",
+      "status": "conditional-excluded",
+      "reason": "연천군 11/27 신규 홍보영상이지만 수의시담(수의계약)으로 일반 경쟁입찰 대상이 아니어서 활성 카드에서 제외."
+    },
+    {
+      "noticeNo": "R26BK01830859-001",
+      "status": "conditional-excluded",
+      "reason": "애니메이션 영화 녹음·사운드 후반작업이 핵심이라 페리굿의 3D/XR/영상 제작 핵심 범위와 거리가 있어 이번 활성 카드에서 제외; 최신 차수는 001 확인."
+    },
+    {
+      "noticeNo": "R26BD00306428",
+      "status": "expired-before-snapshot",
+      "reason": "중앙선거관리위원회 방송광고·선거정보영상 사전규격 의견제출이 11/28 23:59 종료되어 11/29 활성 목록에서 제외. 본공고 전환 여부는 후속 추적."
+    },
+    {
+      "noticeNo": "R26BK01862408-001",
+      "status": "conditional-excluded",
+      "reason": "KAIST VR기반 보행자 시뮬레이터 구매 재공고. 12/3 마감이지만 물품 구매 중심의 소액수의견적이라 콘텐츠/개발 용역 레이더의 활성 카드에서 제외."
+    },
+    {
+      "noticeNo": "R26BK01861718-000",
+      "status": "conditional-excluded",
+      "reason": "FITI시험연구원 3D 모델링 소프트웨어 구매. 규격가격동시입찰이지만 상용 소프트웨어 구매 중심이라 3D 제작/콘텐츠 과업으로 보지 않아 제외."
+    },
+    {
+      "noticeNo": "R26BK01863087-000",
+      "status": "conditional-excluded",
+      "reason": "한서대 CES 2027 전시·운영 통합은 수의시담/수의계약으로 공개 경쟁입찰 대상이 아니며 11/30 마감. 일반 입찰 카드에서는 제외."
+    },
+    {
+      "noticeNo": "R26BK01862846-000",
+      "status": "conditional-excluded",
+      "reason": "국립고궁박물관 만국박람회 특별전 전시장 운영 및 관리. 수의시담·수의계약으로 일반 경쟁입찰 대상이 아니며 11/30 마감."
+    }
+  ],
+  "lifecycleChanges": [
+    {
+      "noticeNo": "R26BK01813783-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "11/06 게시 본공고 신규 확인"
+    },
+    {
+      "noticeNo": "R26BK01835214-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "11/17 게시 본공고 신규 확인"
+    },
+    {
+      "noticeNo": "R26BK01846193-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "11/20 게시 재공고 신규 확인"
+    },
+    {
+      "noticeNo": "R26BK01835788-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "11/17 게시 본공고를 국립중앙의료원 공식 홈페이지에서 재확인; 12/28 마감 본공고 확인"
+    },
+    {
+      "noticeNo": "R26BK01813987-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "2026-11-27 independent broad search confirmed current active notice"
+    },
+    {
+      "noticeNo": "R26BK01825212-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "2026-11-27 independent broad search confirmed current active notice"
+    },
+    {
+      "noticeNo": "R26BK01844814-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "2026-11-27 independent broad search confirmed current active notice"
+    },
+    {
+      "noticeNo": "R26BK01859162-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "2026-11-27 independent broad search confirmed current active notice"
+    },
+    {
+      "noticeNo": "R26BK01854479-001",
+      "from": "R26BK01854479-000",
+      "to": "bid",
+      "reason": "11/27 001차 변경공고가 최신 차수로 확인되어 000을 비활성화하고 001만 유지."
+    },
+    {
+      "noticeNo": "R26BK01856819-002",
+      "from": "R26BK01856819-000/001",
+      "to": "bid",
+      "reason": "11/26 002차 변경공고가 최신 차수로 확인되어 최신 제출기한 12/9 12:00을 적용."
+    },
+    {
+      "noticeNo": "R26BK01862315-000",
+      "from": "R26BK01829772-000",
+      "to": "bid",
+      "reason": "기존 11/24 마감 사업의 유찰 후 11/27 신규 재공고 확인."
+    },
+    {
+      "noticeNo": "R26BK01835749-000",
+      "from": "prior failed tender",
+      "to": "bid",
+      "reason": "기존 공고 종료 후 재공고로 활성 상태 재확인."
+    },
+    {
+      "noticeNo": "R26BK01859168-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "11/29 독립 대학·산학협력단 재검색에서 11/27 신규 VR 교육콘텐츠 공고 확인."
+    },
+    {
+      "noticeNo": "R26BK01854489-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "11/29 교육청·전시체험 재검색에서 11/26 신규 AI·디지털 전시 콘텐츠 본공고 확인."
+    },
+    {
+      "noticeNo": "R26BD00306305",
+      "from": "new",
+      "to": "pre-spec",
+      "reason": "11/29 의료·AI 교육콘텐츠 사전규격 재확인. 본공고 전 추적."
+    },
+    {
+      "noticeNo": "R26BD00305704",
+      "from": "new",
+      "to": "pre-spec",
+      "reason": "11/29 과학관 자체조달 사전규격 재확인. 본공고 전 추적."
+    },
+    {
+      "noticeNo": "R26BD00306008",
+      "from": "new",
+      "to": "pre-spec",
+      "reason": "11/29 공공기관 홍보영상 사전규격 재확인. 본공고 전 추적."
+    },
+    {
+      "noticeNo": "R26BD00306305",
+      "from": "pre-spec",
+      "to": "watch",
+      "reason": "11/29 사전규격 의견제출 종료 후 11/30 본공고 미확인. 본공고 전환 추적 유지."
+    },
+    {
+      "noticeNo": "R26BD00305704",
+      "from": "pre-spec",
+      "to": "watch",
+      "reason": "11/29 사전규격 의견제출 종료 후 11/30 본공고 미확인. 국립대구과학관 온라인 홍보 본공고 추적."
+    },
+    {
+      "noticeNo": "R26BD00306008",
+      "from": "pre-spec",
+      "to": "watch",
+      "reason": "11/29 사전규격 의견제출 종료 후 11/30 본공고 미확인. 한국산업단지공단 홍보영상 본공고 추적."
+    },
+    {
+      "noticeNo": "R26BK01838155-000",
+      "from": "new",
+      "to": "bid",
+      "reason": "11/30 독립 전시체험·공공기관 검색에서 현재 본공고 확인."
+    },
+    {
+      "noticeNo": "R26BK01862944-001",
+      "from": "new",
+      "to": "bid",
+      "reason": "11/30 대학·디지털트윈 재검색에서 001차 변경공고 확인. 000과 구분하여 최신 차수만 유지."
+    }
+  ],
+  "coverage": {
+    "note": "2026-11-30 08:00 KST 공개 색인·접근 가능한 원문/상세를 기준으로 4트랙·5분야를 독립 검색했다. 완전한 전수조사가 아니며 비공개·로그인·비색인 영역은 확인 불가. 최근 30일 취소·정정·유찰·재공고 및 기존 Watch의 새 번호도 별도 재검색했다.",
+    "tracks": {
+      "A": {
+        "status": "부분 확인",
+        "searched": [
+          "G2B 본공고·사전규격·정정·취소·재공고",
+          "한전 SRM/한국발전교육원",
+          "LH·KORAIL·공공기관·박물관·과학관·문화재단",
+          "BidPro·씬디스·조달엔·입찰24"
+        ],
+        "limitations": "한전 SRM 일부 상세와 기관 자체조달은 직접 접근/색인 제한. G142600030 이후 최신 공개 재공고 번호는 해당 범위에서 미확인."
+      },
+      "B": {
+        "status": "부분 확인",
+        "searched": [
+          "전국 대학·산학협력단·대학병원·K-MOOC/이러닝",
+          "경일대 디지털트윈 플랫폼",
+          "부산대 VR 교육콘텐츠",
+          "서울과기대 재공고",
+          "EBS 3D CG 애니메이션"
+        ],
+        "limitations": "대학 자체구매·로그인/비색인 영역 전수확인 불가."
+      },
+      "C": {
+        "status": "부분 확인",
+        "searched": [
+          "교육청·학교·S2B 공개 색인",
+          "부산수학문화관 AI·디지털 전시",
+          "교육청·에듀테크 공개 검색"
+        ],
+        "limitations": "S2B 및 일부 교육청/학교 로그인 영역 직접 전수확인 불가."
+      },
+      "D": {
+        "status": "부분 확인",
+        "searched": [
+          "공개 민간 RFP/G2B 민간발주",
+          "영상·애니메이션·CG·AI 콘텐츠 공개 상세",
+          "BidPro·조달엔·입찰24·G2BUP"
+        ],
+        "limitations": "비공개·회원전용 RFP는 확인 불가."
+      }
+    },
+    "keywordGroups": [
+      "VR/AR/MR/XR/4D",
+      "안전·소방·재난·의료·정비 시뮬레이터",
+      "3D/복셀/키애니메이션/CGI/디지털트윈",
+      "온라인교육/K-MOOC/AI 과학 시뮬레이션",
+      "박물관/홍보/교육영상/모션그래픽/전시체험/버추얼프로덕션"
+    ],
+    "specificWatchChecks": [
+      {
+        "query": "한전 한국발전교육원 복합발전 VR SPACE G142600027/G142600030",
+        "result": "G142600030 10/22 마감·낙찰완료 확인. 더 최신 공개 재공고 번호는 해당 범위에서 미확인."
+      },
+      {
+        "query": "강원랜드 스마트(VR·AI) 안전보건교육 동영상 제작",
+        "result": "R26BK01791444-000 유지. 12/2 10:00 마감, 12/1 18:00 자격등록."
+      },
+      {
+        "query": "한국광기술원 마이크로LED 공정장비 VR 교육콘텐츠",
+        "result": "R26BK01782276-000 10/21 마감·계약 확인. 후속 공개 재공고 미확인."
+      },
+      {
+        "query": "강화천문과학관 4D 모션 시스템",
+        "result": "R26BK01751956-000 10/12 마감. 후속 공개 재공고 미확인."
+      },
+      {
+        "query": "한국가스안전공사 VR 시뮬레이션",
+        "result": "R26BK01811953-000 11/19 마감. 활성 목록에서 제외."
+      },
+      {
+        "query": "강원랜드·NIA·KAIST·경일대 신규 11/27~11/30",
+        "result": "강원랜드 R26BK01791444 유지; NIA R26BK01838155 신규 활성; KAIST R26BK01862408-001은 물품구매 제외; 경일대 R26BK01862944-001은 디지털트윈 핵심이지만 SI/장비통합 비중으로 조건부 활성."
+      }
+    ]
+  },
+  "exclusions": [
+    {
+      "noticeNo": "R26BK01822551-000",
+      "reason": "국립청주박물관 디지털문화관: 11/25 10:00 마감이나 자격등록·공동수급협정 11/24 18:00 선마감."
+    },
+    {
+      "noticeNo": "R26BK01849029-000",
+      "reason": "부산 지역제한 행사대행 팝업 전시."
+    },
+    {
+      "noticeNo": "R26BK01846254-000",
+      "reason": "공주시 지역제한 행사대행 팝업 매장."
+    },
+    {
+      "noticeNo": "R26BK01838974-000",
+      "reason": "산업용 CAE 시뮬레이터/알고리즘 개발로 교육·안전 시뮬레이션 직접성 낮음."
+    },
+    {
+      "noticeNo": "R26BK01849457-000",
+      "reason": "VR 기반 보행자 시뮬레이터 물품 구매 중심; 콘텐츠/개발 용역 아님."
+    },
+    {
+      "noticeNo": "R26BK01862666-000",
+      "reason": "홍보영상이지만 수의시담 수의계약으로 일반 경쟁입찰 카드에서 제외."
+    },
+    {
+      "noticeNo": "R26BK01830859-001",
+      "reason": "애니메이션 녹음·사운드 후반작업 중심으로 이번 레이더의 핵심 3D/XR/교육콘텐츠 범위와 직접성이 낮아 제외."
+    },
+    {
+      "noticeNo": "R26BK01862408-001",
+      "reason": "VR 시뮬레이터 물품 구매·소액수의견적. 콘텐츠/개발 용역 아님."
+    },
+    {
+      "noticeNo": "R26BK01861718-000",
+      "reason": "3D 모델링 소프트웨어 정품 구매. 콘텐츠 제작/모델링 용역 아님."
+    },
+    {
+      "noticeNo": "R26BK01863087-000",
+      "reason": "CES 2027 전시·운영 수의시담. 공개 경쟁입찰이 아니어서 일반 활성 카드 제외."
+    },
+    {
+      "noticeNo": "R26BK01862846-000",
+      "reason": "국립고궁박물관 특별전 전시장 운영 수의시담. 일반 경쟁입찰 대상 아님."
+    }
+  ],
+  "evidence": [
+    {
+      "noticeNo": "R26BK01813783-000",
+      "sources": [
+        "https://bidchammo.com/notice/R26BK01813783",
+        "https://www.sankun.com/bid-info/9YGk8I97B_eSg3px34jbp5bEQNHYcSvHn0VeB7Y1Jw4"
+      ],
+      "confidence": "교차확인",
+      "note": "추정가격 704,069,091원, 예산 774,476,000원, 11/30 17:00 마감, 자격등록 11/29 18:00, 기술90/가격10."
+    },
+    {
+      "noticeNo": "R26BK01835214-000",
+      "sources": [
+        "https://bid24.kr/b/R26BK01835214",
+        "https://bidchammo.com/notice/R26BK01835214"
+      ],
+      "confidence": "교차확인",
+      "note": "사업예산 50,000,000원, 11/30 11:00 마감, 자격등록 11/29 18:00, 방송영상독립제작자/비디오물제작업, 기술90/가격10."
+    },
+    {
+      "noticeNo": "R26BK01846193-000",
+      "sources": [
+        "https://work.00data.kr/projects/R26BK01846193",
+        "https://ggmadang.com/bid/R26BK01846193",
+        "https://www.sankun.com/bid-info/CCZG9oMxA7HxIEjxxl-q50aGzHkvrF4hzKBzbzU9m28"
+      ],
+      "confidence": "교차확인",
+      "note": "추정가격 85,960,000원, 예산 94,556,000원, 12/1 10:00 마감, 자격등록 11/30 18:00, 기술90/가격10. 가격전자투찰+제안서 방문 제출."
+    },
+    {
+      "noticeNo": "R26BK01822551-000",
+      "sources": [
+        "https://bid24.kr/b/R26BK01822551",
+        "https://bidchammo.com/notice/R26BK01822551"
+      ],
+      "confidence": "교차확인",
+      "note": "11/25 10:00 마감이나 자격등록·공동수급협정 11/24 18:00 선마감. 규격가격동시입찰."
+    },
+    {
+      "noticeNo": "R26BK01835788-000",
+      "sources": [
+        "https://www.nmc.or.kr/nmc/board/B0000003/28445",
+        "https://bid24.kr/b/R26BK01835788",
+        "https://www.sankun.com/bid-info/Rtpdfw7jGgj5TbyvymoMsI1-gIc-pz9mp7spxRDDANs"
+      ],
+      "confidence": "공식+교차확인",
+      "note": "국립중앙의료원 공식 공고 제2026-231호가 나라장터 R26BK01835788-000을 명시. 추정가격 363,636,364원, 예산 400,000,000원, 12/28 11:00 마감, 자격등록 12/27 18:00, 기술90/가격10."
+    },
+    {
+      "noticeNo": "R26BK01813987-000",
+      "sources": [
+        "https://narais.com/b/servc/R26BK01813987/000",
+        "https://bidchammo.com/notice/R26BK01813987"
+      ],
+      "confidence": "교차확인",
+      "note": "4.2억원 추정가격, 11/27 10:00 마감, 11/26 18:00 등록·공동수급협정, 기술90/가격10."
+    },
+    {
+      "noticeNo": "R26BK01825212-000",
+      "sources": [
+        "https://work.00data.kr/projects/R26BK01825212",
+        "https://prebid.co.kr/bid/R26BK01825212-000"
+      ],
+      "confidence": "교차확인",
+      "note": "추정가격 272,727,273원, 예산 약 3억원, 11/27 10:00 마감, 11/26 18:00 등록·공동수급협정, 협상 기술90/가격10."
+    },
+    {
+      "noticeNo": "R26BK01841055-000",
+      "sources": [
+        "https://www.gonggoitda.com/bids/R26BK01841055",
+        "https://todayjiwon.co.kr/procurement/bcfa22b5-7163-4615-9141-e40900ad40b2"
+      ],
+      "confidence": "교차확인",
+      "note": "iCADPlus 디지털트윈 환경구축, 추정가격 56,363,636원, 예산 62,000,000원, 11/30 10:00 마감."
+    },
+    {
+      "noticeNo": "R26BK01844814-000",
+      "sources": [
+        "https://bid24.kr/b/R26BK01844814",
+        "https://work.00data.kr/projects/R26BK01844814"
+      ],
+      "confidence": "교차확인",
+      "note": "VR 교육콘텐츠, 추정가격 30,909,091원, 예산 34,000,000원, 12/8 10:00 마감, 기술80/가격20, 비디오물제작업."
+    },
+    {
+      "noticeNo": "R26BK01859162-000",
+      "sources": [
+        "https://www.modoobid.co.kr/bid/2611S01859162000/2026",
+        "https://todayjiwon.co.kr/procurement/00ecd9d9-a80e-4585-bb87-dc27363bc6d2"
+      ],
+      "confidence": "교차확인",
+      "note": "추정가격 2,541,818,182원, 예산 2,812,530,800원, 12/8 10:00 마감, 기술90/가격10, 공동이행 또는 분담이행."
+    },
+    {
+      "noticeNo": "R26BK01841737-000",
+      "sources": [
+        "https://work.00data.kr/projects/R26BK01841737",
+        "https://www.sankun.com/bid-info/glQ7TxEM7o2Oc2ATEYE0pSTGT7k0rUp_T9gfHXBDQ3k"
+      ],
+      "confidence": "교차확인",
+      "note": "예산 929,000,000원, 11/30 11:00 마감, 11/29 18:00 등록, 기술90/가격10, 공동이행."
+    },
+    {
+      "noticeNo": "R26BK01835749-000",
+      "sources": [
+        "https://work.00data.kr/projects/R26BK01835749",
+        "https://www.jodaln.com/bid/R26BK01835749/000"
+      ],
+      "confidence": "교차확인",
+      "note": "재공고, 추정가격 200,000,000원, 예산 220,000,000원, 11/30 11:00 마감, 11/29 18:00 등록, 기술80/가격20."
+    },
+    {
+      "noticeNo": "R26BK01862315-000",
+      "sources": [
+        "https://bid24.kr/b/R26BK01862315",
+        "https://ipchal.kr/notice/G-R26BK01862315"
+      ],
+      "confidence": "교차확인",
+      "note": "11/27 재공고, 추정가격 68,181,818원, 예산 75,000,000원, 12/8 11:00 마감, 12/7 18:00 등록, 기술90/가격10."
+    },
+    {
+      "noticeNo": "R26BK01856606-000",
+      "sources": [
+        "https://work.00data.kr/projects/R26BK01856606",
+        "https://ipchal.kr/notice/G-R26BK01856606"
+      ],
+      "confidence": "교차확인",
+      "note": "추정가격 50,000,000원, 예산 55,000,000원, 12/8 10:00 마감, 12/7 18:00 등록, 기술80/가격20."
+    },
+    {
+      "noticeNo": "R26BK01854479-001",
+      "sources": [
+        "https://www.bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=3216247",
+        "https://joyjodal.kr/bid/domestic/3620126/"
+      ],
+      "confidence": "교차확인",
+      "note": "001차 변경공고, 사업금액 25,000,000원, 직접입찰, 12/7 10:30 투찰·11:30 개찰, 업종·지역 제한 없음, 공동수급 불허."
+    },
+    {
+      "noticeNo": "R26BK01858530-000",
+      "sources": [
+        "https://narais.com/b/servc/R26BK01858530/000",
+        "https://gongong.kr/notice/R26BK01858530"
+      ],
+      "confidence": "교차확인",
+      "note": "추정가격 363,636,364원, 예산 403,350,000원, 2027/1/6 10:00 마감, 공동이행."
+    },
+    {
+      "noticeNo": "R26BK01856819-002",
+      "sources": [
+        "https://jodaln.com/bid/R26BK01856819/002",
+        "https://g2bup.com/bids/R26BK01856819"
+      ],
+      "confidence": "교차확인",
+      "note": "최신 002차, 추정가격 100,000,000원, 예산 110,000,000원, 12/9 12:00 마감, 12/8 18:00 등록, 기술80/가격20."
+    },
+    {
+      "noticeNo": "R26BK01853513-000",
+      "sources": [
+        "https://g2bup.com/bids/R26BK01853513",
+        "https://ipchal.kr/notice/G-R26BK01853513"
+      ],
+      "confidence": "교차확인",
+      "note": "추정가격 약 100,000,000원, 예산 110,000,000원, 12/7 11:00 마감, 12/6 18:00 등록."
+    },
+    {
+      "noticeNo": "R26BK01856156-000",
+      "sources": [
+        "https://work.00data.kr/projects/R26BK01856156",
+        "https://bid24.kr/b/R26BK01856156"
+      ],
+      "confidence": "교차확인",
+      "note": "3D CG 애니메이션, 추정가격 117,450,000원, 예산 129,195,000원, 12/7 10:00 마감, 12/6 18:00 등록, 기술80/가격20."
+    },
+    {
+      "noticeNo": "R26BK01856211-000",
+      "sources": [
+        "https://bid24.kr/b/R26BK01856211",
+        "https://g2bup.com/bids/R26BK01856211"
+      ],
+      "confidence": "교차확인",
+      "note": "FOOH 실감형 콘텐츠, 추정가격 81,818,182원, 예산 90,000,000원, 12/10 10:00 마감, 인천 지역제한, 기술80/가격20."
+    },
+    {
+      "noticeNo": "R26BD00306428",
+      "sources": [
+        "https://todayjiwon.co.kr/procurement/pre-specs/0edd39d8-627a-4054-a5e4-9b4f5831280a",
+        "https://joyjodal.kr/bid/domestic/3614156/"
+      ],
+      "confidence": "교차확인",
+      "note": "사전규격, 80,000,000원, 의견마감 11/28 23:59. 본공고 아님."
+    }
+  ],
+  "currentNotices": [
+    {
+      "noticeNo": "LH-2026-VR-SAFETY-WATCH",
+      "title": "2026년 VR 안전교육 콘텐츠 제작 및 찾아가는 VR 체험교육 운영 용역 후속·유사발주 추적",
+      "d": "본공고 마감 · 후속발주 Watch",
+      "lifecycle": "watch",
+      "bidMethod": "확인 필요",
+      "url": "https://www.bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=3145241",
+      "amount": "1억 4,221만 9,000원"
+    },
+    {
+      "noticeNo": "R26DD20885559",
+      "title": "마이크로LED 공정장비 VR 교육콘텐츠 개발 · 본공고 전환 추적",
+      "d": "2026.10.21 10:00 수의시담 종료 · 후속 재발주 Watch",
+      "lifecycle": "watch",
+      "bidMethod": "확인 필요",
+      "url": "https://sujubut.com/bid/domestic/3518419/",
+      "amount": "2026-10-20 18:18 본공고 수의계약 60,000,000원, 10/21 10:00 마감(기존 10월 발주계획 대응)"
+    },
+    {
+      "noticeNo": "R26BK01751956-000",
+      "title": "강화천문과학관 천체투영관 4D 모션 시스템 구축 · 유찰·후속 재공고 추적",
+      "d": "2026.10.12 16:00 마감 · 재공고/유찰 추적",
+      "lifecycle": "watch",
+      "bidMethod": "제안서+발표",
+      "url": "https://seenthis.kr/bid/791899?sca=%EB%AC%BC%ED%92%88",
+      "amount": "4억 4,620만 4,000원"
+    },
+    {
+      "noticeNo": "R26BK01776705-000",
+      "title": "한국영화 예토 AI 기반 영상 제작 용역",
+      "d": "2026.11.30 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://www.bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=3190246",
+      "amount": "444,884,000원(부가세 포함), 추정가격 404,440,000원"
+    },
+    {
+      "noticeNo": "R26BD00287573",
+      "title": "2026학년도 AI·DX 교양교과목 온라인 학습콘텐츠 촬영 및 편집 위탁 용역",
+      "d": "2026.10.25 23:59 사전규격 종료 · 본공고 후속 Watch",
+      "lifecycle": "watch",
+      "bidMethod": "확인 필요",
+      "url": "https://kimkj.com/ai-board/?mod=document&uid=19503",
+      "amount": "44,000,000원(사전규격 사업금액, VAT 세부구분 미검증)"
+    },
+    {
+      "noticeNo": "R26BK01786133-000",
+      "title": "2027년 안전한-TV 영상 제작 및 채널 운영",
+      "d": "2026.12.08 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://sujubut.com/bid/domestic/3538307/",
+      "amount": "272,362,000원(VAT 포함), 추정가격 245,454,545원"
+    },
+    {
+      "noticeNo": "R26BD00289675",
+      "title": "수원관광 홍보용 DOOH 디지털옥외광고 영상 제작 사전규격 후속 추적",
+      "d": "2026.10.28 23:59 사전규격 종료 · 신규 본공고 Watch",
+      "lifecycle": "watch",
+      "bidMethod": "확인 필요",
+      "url": "https://sujubut.com/bid/domestic/3528830/",
+      "amount": "95,000,000원(사전규격 사업금액; VAT 세부 확인)"
+    },
+    {
+      "noticeNo": "R26BK01791444-000",
+      "title": "강원랜드 스마트(VR·AI) 안전보건교육 동영상 제작",
+      "d": "2026.12.02 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://www.sujubut.com/bid/domestic/3573758/",
+      "amount": "2억원"
+    },
+    {
+      "noticeNo": "R26BK01821049-000",
+      "title": "2027년 고용노동부 영상 제작 및 운영용역",
+      "d": "2026.12.03 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01821049",
+      "amount": "5억 2,426만 2,000원"
+    },
+    {
+      "noticeNo": "R26BK01834352-000",
+      "title": "2027년「영상 콘텐츠 제작」용역",
+      "d": "2026.12.07 17:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01834352",
+      "amount": "2억 7,000만원"
+    },
+    {
+      "noticeNo": "R26BK01831310-000",
+      "title": "(혁신) 원격수업 온라인 콘텐츠 개발·제작",
+      "d": "2026.11.30 14:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01831310",
+      "amount": "9,813만원(VAT 포함)"
+    },
+    {
+      "noticeNo": "R26BK01841055-000",
+      "title": "iCADPlus를 활용한 디지털트윈 환경구축",
+      "d": "2026.11.30 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://www.axdevhub.com/bids/icadplus%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%94%94%EC%A7%80%ED%84%B8%ED%8A%B8%EC%9C%88-%ED%99%98%EA%B2%BD%EA%B5%AC%EC%B6%95-R26BK01841055-000",
+      "amount": "6,200만원(VAT 포함)"
+    },
+    {
+      "noticeNo": "R26BK01830879-000",
+      "title": "2027년 김포시 유튜브 영상 콘텐츠 제작 운영 용역",
+      "d": "2026.12.01 17:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01830879",
+      "amount": "1억 500만원(VAT 포함)"
+    },
+    {
+      "noticeNo": "R26BK01834925-000",
+      "title": "2027년 김포시 SNS 콘텐츠 제작 및 운영 용역",
+      "d": "2026.11.30 17:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://todayjiwon.co.kr/procurement/163cc4aa-1118-4fd4-94f4-ae4716ecf3e4",
+      "amount": "1억 1,000만원(VAT 포함)"
+    },
+    {
+      "noticeNo": "R26BK01831668-000",
+      "title": "두류젊코 미디어 콘텐츠 제작 용역(긴급)",
+      "d": "2026.11.30 16:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://todayjiwon.co.kr/procurement/60e52d44-a3ef-4bea-a15d-3588089a58ef",
+      "amount": "1억 1,000만원(VAT 포함)"
+    },
+    {
+      "noticeNo": "R26BK01836843-000",
+      "title": "카자흐스탄 크즐오르다 대학교 AI 단과대학 VR 실습실 장비 설치사업 구축",
+      "d": "2026.11.30 11:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01836843",
+      "amount": "1억 487만원(VAT 포함)"
+    },
+    {
+      "noticeNo": "R26BK01846476-000",
+      "title": "AI 기반 인천문화유산 애니메이션 콘텐츠 제작 용역",
+      "d": "2026.12.02 16:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://narais.com/b/servc/R26BK01846476/000",
+      "amount": "2억원(VAT 포함), 추정가격 1억 8,181만 8,182원"
+    },
+    {
+      "noticeNo": "R26BK01813783-000",
+      "title": "2027년 이러닝 운영 사업",
+      "d": "2026.11.30 17:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bidchammo.com/notice/R26BK01813783",
+      "amount": "7억 7,447만 6,000원(VAT 포함), 추정가격 7억 406만 9,091원"
+    },
+    {
+      "noticeNo": "R26BK01835214-000",
+      "title": "2027년 국립중앙의료원 유튜브 영상 콘텐츠 제작 용역",
+      "d": "2026.11.30 11:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01835214",
+      "amount": "5,000만원(VAT 포함), 추정가격 4,545만 4,545원"
+    },
+    {
+      "noticeNo": "R26BK01846193-000",
+      "title": "(긴급) K-DEX 2026 창원공동관 설치 운영 용역",
+      "d": "2026.12.01 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://work.00data.kr/projects/R26BK01846193",
+      "amount": "9,455만 6,000원(VAT 포함), 추정가격 8,596만원"
+    },
+    {
+      "noticeNo": "R26BK01835788-000",
+      "title": "2027년 공공보건의료 이러닝 콘텐츠 개발 및 운영",
+      "d": "2026.12.28 11:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://www.nmc.or.kr/nmc/board/B0000003/28445",
+      "amount": "4억원(VAT 포함), 추정가격 3억 6,363만 6,364원"
+    },
+    {
+      "noticeNo": "R26BK01844814-000",
+      "title": "목포가톨릭대학교 해군 장병 도박중독 예방 VR 교육콘텐츠 제작",
+      "d": "2026.12.08 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01844814",
+      "amount": "3,400만원(VAT 포함), 추정가격 3,090만 9,091원"
+    },
+    {
+      "noticeNo": "R26BK01859162-000",
+      "title": "2027년 댐-하천 디지털트윈 물관리플랫폼 유지보수",
+      "d": "2026.12.08 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://www.modoobid.co.kr/bid/2611S01859162000/2026",
+      "amount": "28억 1,253만 800원(VAT 포함), 추정가격 25억 4,181만 8,182원"
+    },
+    {
+      "noticeNo": "R26BK01841737-000",
+      "title": "2027년 농식품부 온라인 홍보 콘텐츠 제작 확산",
+      "d": "2026.11.30 11:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://work.00data.kr/projects/R26BK01841737",
+      "amount": "929,000,000원(VAT 포함), 추정가격 844,545,455원"
+    },
+    {
+      "noticeNo": "R26BK01835749-000",
+      "title": "2026년 첨단제작 집중지원 영화 ‘괴기병동’ 후반작업 CG 용역",
+      "d": "2026.11.30 11:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://work.00data.kr/projects/R26BK01835749",
+      "amount": "220,000,000원(VAT 포함), 추정가격 200,000,000원"
+    },
+    {
+      "noticeNo": "R26BK01862315-000",
+      "title": "2026 반도체소부장 혁신융합대학사업 동영상 콘텐츠 개발 용역",
+      "d": "2026.12.08 11:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01862315",
+      "amount": "75,000,000원(VAT 포함), 추정가격 68,181,818원"
+    },
+    {
+      "noticeNo": "R26BK01856606-000",
+      "title": "2026년 첨단제작 집중지원 영화 복수귀 후반작업 DI 용역",
+      "d": "2026.12.08 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://work.00data.kr/projects/R26BK01856606",
+      "amount": "55,000,000원(VAT 포함), 추정가격 50,000,000원"
+    },
+    {
+      "noticeNo": "R26BK01854479-001",
+      "title": "대구대학교 신규 홍보 영상 제작",
+      "d": "2026.12.07 11:30",
+      "lifecycle": "bid",
+      "bidMethod": "가격입찰",
+      "url": "https://www.bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=3216247",
+      "amount": "25,000,000원(VAT 포함), 추정가격 22,727,273원"
+    },
+    {
+      "noticeNo": "R26BK01858530-000",
+      "title": "2027년 과학기술·정보통신 문화 확산 홍보 영상 제작",
+      "d": "2027.01.06 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://narais.com/b/servc/R26BK01858530/000",
+      "amount": "403,350,000원(VAT 포함), 추정가격 363,636,364원"
+    },
+    {
+      "noticeNo": "R26BK01856819-002",
+      "title": "2026년 한국영화 첨단제작 집중지원 영화 [심판] AI 제작 용역 입찰공고",
+      "d": "2026.12.09 12:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://jodaln.com/bid/R26BK01856819/002",
+      "amount": "110,000,000원(VAT 포함), 추정가격 100,000,000원"
+    },
+    {
+      "noticeNo": "R26BK01853513-000",
+      "title": "2026년 중예산 한국영화 제작지원작 투피스 CG/VFX 제작 용역",
+      "d": "2026.12.07 11:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://ipchal.kr/notice/G-R26BK01853513",
+      "amount": "110,000,000원(VAT 포함), 추정가격 약 100,000,000원"
+    },
+    {
+      "noticeNo": "R26BK01856156-000",
+      "title": "2027년 명의 3D CG 애니메이션 외주 제작 용역",
+      "d": "2026.12.07 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01856156",
+      "amount": "129,195,000원(VAT 포함), 추정가격 117,450,000원"
+    },
+    {
+      "noticeNo": "R26BK01856211-000",
+      "title": "2026 문화선도산단 FOOH 콘텐츠 개발 용역",
+      "d": "2026.12.10 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://bid24.kr/b/R26BK01856211",
+      "amount": "90,000,000원(VAT 포함), 추정가격 81,818,182원"
+    },
+    {
+      "noticeNo": "R26BK01859168-000",
+      "title": "의학연구원 IPE 죽음교육 VR 콘텐츠 개발 용역",
+      "d": "2026.12.10 10:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://narais.com/b/servc/R26BK01859168/000",
+      "amount": "85,000,000원(VAT 포함), 추정가격 77,272,727원"
+    },
+    {
+      "noticeNo": "R26BK01854489-000",
+      "title": "2026년 부산수학문화관 AI디지털 전시 콘텐츠 개발 제작 및 설치 제안요청서",
+      "d": "2026.12.08 16:00",
+      "lifecycle": "bid",
+      "bidMethod": "제안서 필수",
+      "url": "https://nara.salusai.kr/notice/980326",
+      "amount": "221,000,000원(VAT 포함), 추정가격 200,909,091원"
+    },
+    {
+      "noticeNo": "R26BD00306305",
+      "title": "한국형 병원 전 중증도 분류(Pre-KTAS) AI 영상 기반 인터랙티브 교육 콘텐츠 개발 용역",
+      "d": "사전규격 의견제출 종료 · 본공고 전환 추적",
+      "lifecycle": "watch",
+      "bidMethod": "확인 필요",
+      "url": "https://nara.salusai.kr/notice/970196",
+      "amount": "80,000,000원(VAT 포함 추정), 본공고 전",
+      "deadlineType": "사전규격 종료 · 본공고 입찰마감 아님"
+    },
+    {
+      "noticeNo": "R26BD00305704",
+      "title": "국립대구과학관 2027년 온라인 홍보 운영 용역",
+      "d": "사전규격 의견제출 종료 · 본공고 전환 추적",
+      "lifecycle": "watch",
+      "bidMethod": "확인 필요",
+      "url": "https://nara.salusai.kr/notice/962537",
+      "amount": "90,000,000원, 본공고 전",
+      "deadlineType": "사전규격 종료 · 본공고 입찰마감 아님"
+    },
+    {
+      "noticeNo": "R26BD00306008",
+      "title": "한국산업단지공단 종합홍보영상 제작용역",
+      "d": "사전규격 의견제출 종료 · 본공고 전환 추적",
+      "lifecycle": "watch",
+      "bidMethod": "확인 필요",
+      "url": "https://nara.salusai.kr/notice/962713",
+      "amount": "80,000,000원, 본공고 전",
+      "deadlineType": "사전규격 종료 · 본공고 입찰마감 아님"
+    },
+    {
+      "noticeNo": "R26BK01838155-000",
+      "title": "2027년 디지털정부 전시체험관 운영 및 관리",
+      "lifecycle": "bid",
+      "d": "2026.12.01 10:00",
+      "deadlineType": "전자입찰 마감 12/1 10:00 · 자격등록·공동수급협정 11/30 18:00",
+      "amount": "99,876,834원(VAT 포함), 추정가격 90,797,122원",
+      "url": "https://narais.com/b/servc/R26BK01838155/000",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "디지털정부 전시체험관 운영·콘텐츠 업데이트·홍보물 제작이 핵심으로 전시체험·디지털콘텐츠 역량과 직접 연계.",
+      "bidMethodEvidence": "제한경쟁·협상에 의한 계약, 기술90/가격10. 제안서 평가형. 산업디자인전문회사(환경디자인/종합디자인) 요건과 전시회기획및대행서비스 직접생산확인 요건 확인. 공동이행 가능. 발표 의무는 원문에서 확인 필요.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "한국지능정보사회진흥원",
+      "source": "한국지능정보사회진흥원·나라장터",
+      "f": "조건부",
+      "why": "전시체험관 운영과 콘텐츠 업데이트는 적합하나 산업디자인 전문회사/직접생산 요건 때문에 단독 참가 자격은 조건부.",
+      "task": "2027년 디지털정부 전시체험관 운영·시설관리·콘텐츠 업데이트",
+      "q": "산업디자인전문회사(환경디자인/종합디자인), 중소기업·소상공인, 전시회기획및대행서비스 직접생산확인증명서",
+      "j": "공동이행 가능",
+      "noticeType": "본공고",
+      "peligoodFit": "조건부",
+      "sourceURL": "https://narais.com/b/servc/R26BK01838155/000"
+    },
+    {
+      "noticeNo": "R26BK01862944-001",
+      "title": "스마트 자율제조 시스템 통합 플랫폼 구축 용역[긴급]",
+      "lifecycle": "bid",
+      "d": "2026.12.08 14:00",
+      "deadlineType": "가격입찰 마감 12/8 14:00 · 제안서·자격등록 12/8 11:00 · 방문 제출 · 발표 없음",
+      "amount": "626,500,000원(VAT 포함), 추정가격 569,545,455원",
+      "url": "https://jodaln.com/bid/R26BK01862944/001",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "5개 제조공정의 디지털트윈 실습라인·데이터 수집·OPC UA·3D 디지털트윈 통합이 핵심으로 페리굿의 가상공장/디지털트윈 역량과 직접 연계되지만 SI·장비통합 비중이 큼.",
+      "bidMethodEvidence": "001차 변경공고. 제한경쟁·협상에 의한 계약, 기술80/가격20. 제안서·서류는 12/8 11:00 경일대 구매팀 방문 제출, 가격입찰은 나라장터 14:00. 기술평가는 서류평가이며 발표 없음. 공동수급 불허.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "경일대학교 산학협력단",
+      "source": "경일대학교 산학협력단·나라장터",
+      "f": "조건부",
+      "why": "디지털트윈/가상공장 핵심 과업이지만 소프트웨어사업자 등록, 중소기업 요건, 제조장비·센서·PLC·로봇 통합 및 6명 이상 인력평가 때문에 단독 수주보다는 SI 파트너 협력이 현실적.",
+      "task": "스마트 자율제조 데이터 수집시스템·디지털트윈 실습라인 10종 구축 및 통합",
+      "q": "소프트웨어사업자(컴퓨터관련서비스업), 중소기업·소상공인 확인서, 상세 실적/인력요건 원문 확인",
+      "j": "공동수급 불허",
+      "noticeType": "변경공고",
+      "peligoodFit": "조건부",
+      "sourceURL": "https://jodaln.com/bid/R26BK01862944/001"
+    }
+  ],
+  "searchLog": {
+    "run": "2026-11-30 08:00 KST",
+    "tracks": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "keywordGroups": 5,
+    "sources": [
+      "G2B",
+      "한전 SRM",
+      "LH",
+      "KORAIL",
+      "D2B",
+      "기관 자체조달",
+      "대학/산학협력단",
+      "S2B/교육청",
+      "공개 민간 RFP",
+      "BidPro",
+      "씬디스",
+      "조달엔",
+      "입찰24"
+    ],
+    "limitations": "원문 비공개/로그인/비색인 영역은 확인 불가. 공개 색인 기반 결과이며 전수조사 아님. 일부 수의시담·물품구매는 활성 카드에서 제외. 한전 SRM G142600030 이후 후속 번호는 해당 범위에서 미확인."
+  },
+  "bidMethodCounts": {
+    "price": 1,
+    "proposal": 31,
+    "presentation": 0,
+    "unknown": 0
+  }
+}
