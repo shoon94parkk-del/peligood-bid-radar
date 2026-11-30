@@ -2,40 +2,14 @@
   "updated": "2026-12-01",
   "executedAt": "2026-12-01T08:01:26+09:00",
   "counts": {
-    "newOrPromoted": 3,
-    "totalValid": 43,
-    "bid": 35,
+    "newOrPromoted": 2,
+    "totalValid": 42,
+    "bid": 34,
     "watch": 8,
     "preSpec": 0,
     "plan": 0
   },
   "new": [
-    {
-      "noticeNo": "R26BK01846270-000",
-      "title": "풍납동 토성 안내센터 전시콘텐츠 설계 및 제작·설치 용역",
-      "lifecycle": "bid",
-      "d": "2026.12.01 16:00",
-      "deadlineType": "제안서 마감 12/1 16:00 · 자격등록 11/30 18:00",
-      "amount": "약 15.2억원(VAT 포함), 추정가격 약 13.8억원",
-      "url": "https://jodalfit.co.kr/notices/R26BK01846270",
-      "urlType": "discovery",
-      "bidMethod": "제안서+발표",
-      "fitEvidence": "백제 역사공간의 전시 연출·체험형 콘텐츠 설계·제작·설치 사업으로 전시체험·디지털콘텐츠 역량과 직접 연계.",
-      "bidMethodEvidence": "제한경쟁·협상에 의한 계약. 제안서 제출형 사업이며 전시콘텐츠 설계·제작·설치가 핵심. 발표 여부는 원문 확인 필요.",
-      "t": "active",
-      "n": 1,
-      "h": 1,
-      "a": "서울특별시",
-      "source": "서울특별시·나라장터",
-      "f": "매우 높음",
-      "why": "대형 전시콘텐츠 제작·설치 사업이며 지역 제한 없음으로 공개되어 협력/수주 검토 가치가 높음.",
-      "task": "풍납동 토성 안내센터 전시콘텐츠 설계·제작·설치",
-      "q": "소프트웨어사업자(디지털콘텐츠개발서비스), 산업디자인전문회사, 비디오물제작업 등 공고 원문 요건 확인",
-      "j": "공동수급 조건 원문 확인 필요",
-      "noticeType": "본공고",
-      "peligoodFit": "매우 높음",
-      "sourceURL": "https://jodalfit.co.kr/notices/R26BK01846270"
-    },
     {
       "noticeNo": "R26BK01798155-002",
       "title": "2027~2028년 대한적십자사 e-배움터 이러닝 시스템 위탁 운영 용역",
@@ -100,6 +74,11 @@
       "noticeNo": "R26BK01862408-001",
       "status": "conditional-excluded",
       "reason": "KAIST (재공고) VR기반 보행자 시뮬레이터 구매. 최신 001차가 존재하지만 장비 구매 중심 물품공고로 페리굿 콘텐츠 수주 대상에서 제외. -000을 활성화하지 않고 최신 차수 001만 기록."
+    },
+    {
+      "noticeNo": "R26BK01846270-000",
+      "status": "missed-registration",
+      "reason": "풍납동 토성 안내센터 전시콘텐츠 설계 및 제작·설치. 입찰마감은 12/1 16:00이나 자격등록이 11/30 18:00에 선마감되어 이번 실행시점 참여 불가."
     }
   ],
   "lifecycleChanges": [
@@ -198,15 +177,6 @@
   ],
   "evidence": [
     {
-      "noticeNo": "R26BK01846270-000",
-      "sources": [
-        "https://jodalfit.co.kr/notices/R26BK01846270",
-        "https://pikk.co.kr/bid/7230"
-      ],
-      "confidence": "교차확인",
-      "note": "풍납동 토성 안내센터 전시콘텐츠 설계·제작·설치, 약 15.2억원 예산, 12/1 마감. 지역 제한 없음으로 공개."
-    },
-    {
       "noticeNo": "R26BK01798155-002",
       "sources": [
         "https://bid24.kr/b/R26BK01798155",
@@ -295,32 +265,6 @@
       "noticeType": "변경공고",
       "peligoodFit": "높음",
       "sourceURL": "https://bid24.kr/b/R26BK01798155"
-    },
-    {
-      "noticeNo": "R26BK01846270-000",
-      "title": "풍납동 토성 안내센터 전시콘텐츠 설계 및 제작·설치 용역",
-      "lifecycle": "bid",
-      "d": "2026.12.01 16:00",
-      "deadlineType": "제안서 마감 12/1 16:00 · 자격등록 11/30 18:00",
-      "amount": "약 15.2억원(VAT 포함), 추정가격 약 13.8억원",
-      "url": "https://jodalfit.co.kr/notices/R26BK01846270",
-      "urlType": "discovery",
-      "bidMethod": "제안서+발표",
-      "fitEvidence": "백제 역사공간의 전시 연출·체험형 콘텐츠 설계·제작·설치 사업으로 전시체험·디지털콘텐츠 역량과 직접 연계.",
-      "bidMethodEvidence": "제한경쟁·협상에 의한 계약. 제안서 제출형 사업이며 전시콘텐츠 설계·제작·설치가 핵심. 발표 여부는 원문 확인 필요.",
-      "t": "active",
-      "n": 1,
-      "h": 1,
-      "a": "서울특별시",
-      "source": "서울특별시·나라장터",
-      "f": "매우 높음",
-      "why": "대형 전시콘텐츠 제작·설치 사업이며 지역 제한 없음으로 공개되어 협력/수주 검토 가치가 높음.",
-      "task": "풍납동 토성 안내센터 전시콘텐츠 설계·제작·설치",
-      "q": "소프트웨어사업자(디지털콘텐츠개발서비스), 산업디자인전문회사, 비디오물제작업 등 공고 원문 요건 확인",
-      "j": "공동수급 조건 원문 확인 필요",
-      "noticeType": "본공고",
-      "peligoodFit": "매우 높음",
-      "sourceURL": "https://jodalfit.co.kr/notices/R26BK01846270"
     },
     {
       "noticeNo": "LH-2026-VR-SAFETY-WATCH",
@@ -1378,7 +1322,7 @@
   "bidMethodCounts": {
     "price": 1,
     "proposal": 32,
-    "presentation": 3,
+    "presentation": 2,
     "unknown": 7
   }
 }
