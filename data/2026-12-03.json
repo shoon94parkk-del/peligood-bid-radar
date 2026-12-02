@@ -2,7 +2,7 @@
   "updated": "2026-12-03",
   "executedAt": "2026-12-03T08:03:38+09:00",
   "counts": {
-    "newOrPromoted": 6,
+    "newOrPromoted": 3,
     "totalValid": 30,
     "bid": 26,
     "watch": 4,
@@ -988,7 +988,9 @@
       "j": "공동수급 여부 원문 확인 필요",
       "noticeType": "본공고",
       "peligoodFit": "조건부",
-      "sourceURL": "https://jodalfit.co.kr/notices/R26BK01856751"
+      "sourceURL": "https://jodalfit.co.kr/notices/R26BK01856751",
+      "participationStatus": "conditional",
+      "participationReason": "서울 지역제한과 소프트웨어사업자(컴퓨터관련서비스사업) 업종 요건을 확인해야 하며, 공개 상세상 공동수급 불허. 단독 참가 가능 여부는 원문 최종 대조 필요."
     },
     {
       "noticeNo": "R26BK01857813-000",
@@ -1066,7 +1068,9 @@
       "j": "공동수급 불허",
       "noticeType": "본공고",
       "peligoodFit": "높음",
-      "sourceURL": "https://www.gonggoitda.com/bids/R26BK01870660"
+      "sourceURL": "https://www.gonggoitda.com/bids/R26BK01870660",
+      "participationStatus": "confirmed",
+      "participationReason": "비디오물제작업 요건과 전국 지역조건이 공개 상세에서 확인되며 공동수급 불허. 규격 적격 후 최저가 선정 방식."
     },
     {
       "noticeNo": "R26BK01866918-000",
@@ -1176,8 +1180,8 @@
   "bidMethodCounts": {
     "price": 3,
     "proposal": 22,
-    "presentation": 2,
-    "unknown": 3
+    "presentation": 1,
+    "unknown": 0
   },
   "keywordGroups": [
     {
