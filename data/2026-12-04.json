@@ -13,8 +13,31 @@
   "updates": [
     {
       "noticeNo": "R26BK01856156-000",
-      "change": "원문 세부조건 재검증",
-      "reason": "데모영상 2종 이메일 제출, 업종코드 4종 중 하나, 공동수급 불가, 제안서 제출 필수. 서면평가 원칙이나 PT 전환 가능으로 발표 의무 미확정."
+      "title": "2027년 명의 3D CG 애니메이션 외주 제작 용역",
+      "lifecycle": "bid",
+      "d": "2026.12.07 10:00",
+      "deadlineType": "제안서·가격입찰·데모영상 이메일 마감 12/7 10:00 · 자격등록 12/6 18:00",
+      "amount": "129,195,000원(VAT 포함), 추정가격 117,450,000원",
+      "url": "https://bid24.kr/b/R26BK01856156",
+      "urlType": "discovery",
+      "bidMethod": "제안서 필수",
+      "fitEvidence": "3D CG 애니메이션 외주 제작으로 3D 모델링·애니메이션 역량과 매우 직접적.",
+      "bidMethodEvidence": "일반경쟁·협상에 의한 계약, 기술80/가격20. 정량·정성 제안서 및 블라인드 제출 필수, 데모 동영상 2종을 별도 이메일로 12/7 10:00까지 제출. 평가는 오프라인 서면평가가 원칙이며 대면 PT로 변경 가능하다고 공고문에 기재되어 있어 발표 의무는 확정하지 않음.",
+      "t": "active",
+      "n": 1,
+      "h": 1,
+      "a": "한국교육방송공사",
+      "source": "한국교육방송공사·나라장터",
+      "f": "매우 높음",
+      "why": "3D CG 애니메이션 자체가 핵심 과업이고 전국 참여 가능.",
+      "task": "2027년 명의 3D CG 애니메이션 외주 제작",
+      "q": "비디오물제작업(3244) 또는 방송영상독립제작사(3230) 또는 영화제작업(3207) 또는 음반·음악영상물제작업(3243); 공동수급 불가",
+      "j": "공동수급 불허",
+      "noticeType": "본공고",
+      "peligoodFit": "매우 높음",
+      "sourceURL": "https://bidpro.co.kr/n0_ipchal/konggo/svc/konggo_view.asp?num=3215268",
+      "participationStatus": "needs-verification",
+      "participationReason": "업종코드 등록 여부 확인 필수. 데모 동영상 2종 이메일 제출이 필수이며, 기술평가는 서면이 원칙이나 PT로 변경될 수 있음."
     }
   ],
   "removedOrExcluded": [
@@ -1070,8 +1093,8 @@
   "bidMethodCounts": {
     "price": 3,
     "proposal": 21,
-    "presentation": 2,
-    "unknown": 3
+    "presentation": 1,
+    "unknown": 0
   },
   "keywordGroups": [
     {
